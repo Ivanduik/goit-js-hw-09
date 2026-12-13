@@ -1,10 +1,138 @@
-*,
-*::before,
-*::after {
+* {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
+  background-color: #fff;
+  color: #2e2f42;
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+}
+
+.task-list {
+  margin: 24px;
+  padding-left: 24px;
+}
+
+.back-link {
+  display: inline-block;
+  margin: 16px 24px 0;
+  color: #2e2f42;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  max-width: 1128px;
+  width: calc(100% - 48px);
+  margin: 24px auto;
+  padding: 0;
+  list-style: none;
+}
+
+.gallery-item {
+  flex-basis: calc((100% - 48px) / 3);
+  min-width: 0;
+}
+
+.gallery-link {
+  display: block;
+}
+
+.gallery-image {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  cursor: zoom-in;
+  transition: transform 250ms ease;
+}
+
+.gallery-image:hover {
+  transform: scale(1.04);
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 408px;
+  max-width: 100%;
+  padding: 24px;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+.feedback-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  width: 100%;
+  padding: 8px 16px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  background-color: transparent;
+}
+
+.feedback-form input {
+  height: 40px;
+}
+
+.feedback-form textarea {
+  height: 80px;
+  resize: none;
+}
+
+.feedback-form input:hover,
+.feedback-form textarea:hover {
+  border-color: #000;
+}
+
+.feedback-form input:focus,
+.feedback-form textarea:focus {
+  outline: none;
+  border-color: #808080;
+}
+
+.feedback-form button {
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4e75ff;
+  color: #fff;
+  font: inherit;
+  font-weight: 500;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
+.feedback-form button:hover,
+.feedback-form button:focus-visible {
+  background-color: #6c8cff;
+}
+
+@media (max-width: 767px) {
+  .gallery-item {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+}
+
+@media (max-width: 479px) {
+  .gallery-item {
+    flex-basis: 100%;
+  }
 }

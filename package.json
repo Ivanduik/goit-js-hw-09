@@ -11,10 +11,13 @@
   "author": "Alexander Repeta <alexander.repeta@gmail.com>",
   "license": "ISC",
   "devDependencies": {
-    "glob": "^13.0.6",
+    "glob": "^15.0.3",
     "postcss": "^8.5.28",
     "postcss-sort-media-queries": "^6.7.1",
     "prettier": "^3.4.2",
     "vite": "^8.3.2"
+  },
+  "dependencies": {
+    "glightbox": "^3.3.1"
   }
 }
